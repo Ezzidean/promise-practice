@@ -34,12 +34,13 @@ let second = await doThisSecond(info);
 let third = await doThisThird(second);
 let forth = await doThisFourth(third);
 
-console.log("Info is:", info);
-console.log("Second is:", second);
-console.log("third is:", third);
-console.log("forth is:", forth);
+//TESTING SUITE
+// console.log("Info is:", info);
+// console.log("Second is:", second);
+// console.log("third is:", third);
+// console.log("forth is:", forth);
 
 //console.log(fetch("http://localhost:3000/api/flintstones"));
-fetch("http://localhost:3000/api/flintstones");
+//fetch("http://localhost:3000/api/flintstones");
 
 console.log("script ends");
